@@ -1,0 +1,116 @@
+.restaurant-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.restaurant-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-header h3 {
+  font-size: 1.5rem;
+  flex: 1;
+}
+
+.rating {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.card-info {
+  padding: 20px;
+  flex: 1;
+}
+
+.card-info p {
+  margin: 10px 0;
+  color: #555;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.address {
+  font-weight: 600;
+  color: #333;
+}
+
+.reviews {
+  color: #999;
+  font-size: 0.85rem;
+}
+
+.hours {
+  color: #667eea;
+  font-weight: 500;
+}
+
+.phone {
+  color: #666;
+}
+
+.distance {
+  background: #f0f0f0;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-weight: 600;
+  color: #764ba2;
+  text-align: center;
+}
+
+.card-actions {
+  display: flex;
+  gap: 10px;
+  padding: 15px 20px;
+  background: #f9f9f9;
+}
+
+.btn-map,
+.btn-info {
+  flex: 1;
+  padding: 12px 16px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+}
+
+.btn-map {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.btn-map:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+.btn-info {
+  background: white;
+  color: #667eea;
+  border: 2px solid #667eea;
+}
+
+.btn-info:hover {
+  background: #667eea;
+  color: white;
+}
